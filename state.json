@@ -150,18 +150,18 @@
    }
   ],
   "realized": 124.3491783669184,
-  "prevPx": 44.060001373291016,
+  "prevPx": NaN,
   "peak": 969.2851855778547,
   "storeBase": 1108.4965910430203,
   "curvePeak": 1122.3405606524461,
   "mdd": -27.099306463559813,
-  "lastTotal": 852.2715943427208,
+  "lastTotal": NaN,
   "buyCnt": 62,
   "tpCnt": 33,
   "storeCnt": 1,
   "injCnt": 2,
   "quarterCnt": 0,
-  "last_date": "2026-12-14"
+  "last_date": "2026-12-15"
  },
  "QLD": {
   "tradeCash": 43.51427430075414,
@@ -329,18 +329,18 @@
    }
   ],
   "realized": 99.15959378048416,
-  "prevPx": 67.25,
+  "prevPx": NaN,
   "peak": 989.2013997061774,
   "storeBase": 1100.9157191743943,
   "curvePeak": 1104.008560805042,
   "mdd": -22.45225343159678,
-  "lastTotal": 894.6545924775436,
+  "lastTotal": NaN,
   "buyCnt": 62,
   "tpCnt": 30,
   "storeCnt": 1,
   "injCnt": 1,
   "quarterCnt": 0,
-  "last_date": "2026-12-14"
+  "last_date": "2026-12-15"
  },
  "SOXL": {
   "tradeCash": 436.8147991849934,
@@ -473,17 +473,17 @@
    }
   ],
   "realized": 131.78330833786845,
-  "prevPx": 30.709999084472656,
+  "prevPx": NaN,
   "peak": 1081.7777762286103,
   "storeBase": 1000,
   "curvePeak": 1081.7777762286103,
   "mdd": -38.3796683628668,
-  "lastTotal": 680.2250727713124,
+  "lastTotal": NaN,
   "buyCnt": 57,
   "tpCnt": 32,
   "storeCnt": 0,
   "injCnt": 0,
   "quarterCnt": 0,
-  "last_date": "2026-12-14"
+  "last_date": "2026-12-15"
  }
 }
